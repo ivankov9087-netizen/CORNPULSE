@@ -19,6 +19,9 @@ ZIP解凍して中の「CORNPULSE.exe」を実行するだけ。
 インストール不要。飽きたらフォルダごと削除でOK。  
 詳しい遊び方は同梱のReadmeをどうぞ。
 
+けっこう難しいFPSです。戦闘練習がチュートリアルに該当します。
+戦闘練習をクリアできなければ本編クリアはまず無理です。
+
 ## ⚠️ 起動時の警告について
 
 本作は個人制作アプリでコード署名がありません。  
@@ -49,6 +52,9 @@ sha256:9d1a2f8b32b4a58f04eb75bd48fd80a7381b77befc43601e9786b15861e823a3
 Just unzip the file and run `CORNPULSE.exe`.  
 Nothing to install. If you get bored, just delete the folder.  
 The included Readme explains how to play.
+
+This is a pretty tough FPS. SKIRMISH serves as the tutorial.  
+If you can't beat SKIRMISH, you've got almost no chance of beating the main game.
 
 ### ⚠️ Windows warning
 
