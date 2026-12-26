@@ -9,7 +9,7 @@
 
 ## 📥 ダウンロード
 
-**[Windows版を無料ダウンロード（ZIP・約507MB）](https://github.com/ivankov9087-netizen/CORNPULSE/releases/download/v0.9/CORNPULSE_V0.96_no-reshade.zip)**
+**[Windows版を無料ダウンロード（ZIP・約507MB）](https://github.com/ivankov9087-netizen/CORNPULSE/releases/download/v0.96/CORNPULSE_V0.96_no-reshade.zip)**
 
 sha256:9d1a2f8b32b4a58f04eb75bd48fd80a7381b77befc43601e9786b15861e823a3
 
@@ -40,7 +40,7 @@ I’m Fields Food, a gaming YouTuber. I made this weird FPS on my own, inspired 
 
 ### 📥 Download
 
-**[Free Windows download (ZIP, ~507 MB)](https://github.com/ivankov9087-netizen/CORNPULSE/releases/download/v0.9/CORNPULSE_V0.96_no-reshade.zip)**
+**[Free Windows download (ZIP, ~507 MB)](https://github.com/ivankov9087-netizen/CORNPULSE/releases/download/v0.96/CORNPULSE_V0.96_no-reshade.zip)**
 
 sha256:9d1a2f8b32b4a58f04eb75bd48fd80a7381b77befc43601e9786b15861e823a3
 
